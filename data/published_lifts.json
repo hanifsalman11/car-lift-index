@@ -966,5 +966,16 @@
     "slab_in": 4.25,
     "trq": 95,
     "date": "2026-12-05"
+  },
+  {
+    "lift_name": "10,000-Lb Overhead Clearfloor 2-Post Lift in 14-Ft (168\") Pole Barn Ceiling",
+    "slug": "10000-lb-overhead-clearfloor-2-post-lift-in-14-ft-168-pole-barn-ceiling-slab-clearance-calculator",
+    "title": "10,000-Lb Overhead Clearfloor 2-Post Lift in 14-Ft (168\") Pole Barn Ceiling Ceiling Height, Concrete Slab & Breaker Calculator (2026)",
+    "description": "Calculate exact garage ceiling clearance (168\" / 14.0 ft), ACI 318 concrete slab thickness (4.25\" @ 3,000 PSI), 95 ft-lb anchor torque, and 240V 30A breaker for 10,000-Lb Overhead Clearfloor 2-Post Lift in 14-Ft (168\") Pole Barn Ceiling.",
+    "cap_lbs": 10000,
+    "ceil_ft": 14.0,
+    "slab_in": 4.25,
+    "trq": 95,
+    "date": "2026-12-06"
   }
 ]
