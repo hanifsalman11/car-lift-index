@@ -999,5 +999,38 @@
     "slab_in": 6.0,
     "trq": 110,
     "date": "2026-12-07"
+  },
+  {
+    "lift_name": "4 Post Car Lift",
+    "slug": "4-post-car-lift-slab-clearance-calculator",
+    "title": "4 Post Car Lift Ceiling Height, Concrete Slab & Breaker Calculator (2026)",
+    "description": "Calculate exact garage ceiling clearance (132\" / 11.0 ft), ACI 318 concrete slab thickness (4.25\" @ 3,000 PSI), 90 ft-lb anchor torque, and 240V 30A breaker for 4 Post Car Lift.",
+    "cap_lbs": 9000,
+    "ceil_ft": 11.0,
+    "slab_in": 4.25,
+    "trq": 90,
+    "date": "2026-12-20"
+  },
+  {
+    "lift_name": "4 Post Car Lift Weight",
+    "slug": "4-post-car-lift-weight-slab-clearance-calculator",
+    "title": "4 Post Car Lift Weight Ceiling Height, Concrete Slab & Breaker Calculator (2026)",
+    "description": "Calculate exact garage ceiling clearance (132\" / 11.0 ft), ACI 318 concrete slab thickness (4.25\" @ 3,000 PSI), 90 ft-lb anchor torque, and 240V 30A breaker for 4 Post Car Lift Weight.",
+    "cap_lbs": 9000,
+    "ceil_ft": 11.0,
+    "slab_in": 4.25,
+    "trq": 90,
+    "date": "2026-12-20"
+  },
+  {
+    "lift_name": "How Much Does A 4 Post Car Lift Weight",
+    "slug": "how-much-does-a-4-post-car-lift-weight-slab-clearance-calculator",
+    "title": "How Much Does A 4 Post Car Lift Weight Ceiling Height, Concrete Slab & Breaker Calculator (2026)",
+    "description": "Calculate exact garage ceiling clearance (132\" / 11.0 ft), ACI 318 concrete slab thickness (4.25\" @ 3,000 PSI), 90 ft-lb anchor torque, and 240V 30A breaker for How Much Does A 4 Post Car Lift Weight.",
+    "cap_lbs": 9000,
+    "ceil_ft": 11.0,
+    "slab_in": 4.25,
+    "trq": 90,
+    "date": "2026-12-20"
   }
 ]
